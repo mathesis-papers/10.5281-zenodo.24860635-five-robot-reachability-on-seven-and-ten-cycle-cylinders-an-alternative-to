@@ -1,0 +1,4 @@
+C_7: 2401 normalized five-words tested; 2 admissible; 14 extensions tested, 0 admissible; 8 adjacent-pair obstructions.
+C_10: 10000 normalized five-words tested; 2 admissible; 20 extensions tested, 0 admissible; 8 adjacent-pair obstructions.
+C_7: 120 ordered triples tested; 4 horizontal steps and 4 vertical steps certified.
+C_10: 120 ordered triples tested; 4 horizontal steps and 4 vertical steps certified.

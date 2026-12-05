@@ -1,0 +1,15 @@
+{
+  "id": "klavzar-et-al-2025-mobile-general-position-cylinders",
+  "revision": 2,
+  "problem_ids": ["klavzar-et-al-2025-mobile-general-position-cylinders"],
+  "topic": "Mobile general position on the seven- and ten-cycle cylinders",
+  "title": "Five-robot reachability on seven- and ten-cycle cylinders: An alternative to Shallcross, Tuite and Vesel's proof of the conjecture of Klavžar et al.",
+  "creators": [
+    {"affiliation": "ChronoAI Pte Ltd, Singapore", "name": "Haobo Ma"},
+    {"affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore", "name": "Wenlin Zhang"}
+  ],
+  "abstract": "We give an alternative to Shallcross, Tuite and Vesel's proof (2026, Proposition 2.3) of the conjecture of Klavžar et al. (§3, immediately after Proposition 3.7, journal p. 776) that the seven- and ten-cycle cylinders have mobile general position number four at every height s ≥ 5. From any placement of five robots in general position, exactly 5(s−4) vertices can be visited: the columns are fixed and each robot can occupy exactly s−4 consecutive rows.",
+  "summary": "Finite cycle-word certificates and a written proof show that five robots have fixed columns. A row sweep visits exactly the reachable vertices, and a four-robot traversal visits the whole cylinder. CylinderSevenTen.result proves the two mobile general position values for every natural height at least five.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/54600497c5a998de506a626581d30b0cd70681af/D5/S3/Combinatorics/Graph/GeneralPosition/CylinderSevenTen.lean#L904"
+}

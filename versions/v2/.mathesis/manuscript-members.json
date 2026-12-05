@@ -1,0 +1,36 @@
+{
+  "archive_bytes": 8084,
+  "archive_sha256": "7b1d2f85f9f197530f9161e59ce65c11a9d8e7dbc317c2af784e83906dfd2dbd",
+  "format": "zip",
+  "gap": null,
+  "members": {
+    "versions/v2/manuscript/README.md": {
+      "archive_path": "README.md",
+      "bytes": 1219,
+      "sha256": "eab61d6a7644c0b333c659bf1b52d59e437108193fd76b0c154936ab3111103e"
+    },
+    "versions/v2/manuscript/checks.txt": {
+      "archive_path": "checks.txt",
+      "bytes": 411,
+      "sha256": "7901326a970c540a1ff710cabe9feef2ba5b2ac40d127d560f7c13e7c8e1e77d"
+    },
+    "versions/v2/manuscript/metadata.json": {
+      "archive_path": "metadata.json",
+      "bytes": 1618,
+      "sha256": "5b62f7903905e61ffd6b30e5c0939315f5cf6f872d2758cb64ca046aa408974e"
+    },
+    "versions/v2/manuscript/note.tex": {
+      "archive_path": "note.tex",
+      "bytes": 12119,
+      "sha256": "90d54d016361c3d241900e0f228fad805841cf1a2a2d6e06d8bf5db20f517b9f"
+    },
+    "versions/v2/manuscript/verify.py": {
+      "archive_path": "verify.py",
+      "bytes": 2825,
+      "sha256": "184aeb58dc66c07eb5099dcf2c5e60e899e4056151ff4fe4d823df3ab7fbbe18"
+    }
+  },
+  "schema": "mathesis.manuscript-members.v1",
+  "state": "available",
+  "version": 2
+}

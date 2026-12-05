@@ -1,0 +1,115 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:klavzar-et-al-2025-mobile-general-position-cylinders:2:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "54600497c5a998de506a626581d30b0cd70681af",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/54600497c5a998de506a626581d30b0cd70681af/D5/S3/Combinatorics/Graph/GeneralPosition/CylinderSevenTen.lean#L904"
+      },
+      "lineage": "collected:klavzar-et-al-2025-mobile-general-position-cylinders:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "klavzar-et-al-2025-mobile-general-position-cylinders",
+      "scope": "in_scope",
+      "statement": "For $r\\in\\{7,10\\}$ and every integer $s\\ge5$,\n$\\operatorname{Mobgp}(C_r\\square P_s)=4$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Five-robot reachability on seven- and ten-cycle cylinders: An alternative to Shallcross, Tuite and Vesel's proof of the conjecture of Klavžar et al.",
+      "toolchain": null,
+      "version": 2,
+      "work": "klavzar-et-al-2025-mobile-general-position-cylinders"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:klavzar-et-al-2025-mobile-general-position-cylinders:2:s2",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "54600497c5a998de506a626581d30b0cd70681af",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/54600497c5a998de506a626581d30b0cd70681af/D5/S3/Combinatorics/Graph/GeneralPosition/CylinderSevenTen.lean#L904"
+      },
+      "lineage": "collected:klavzar-et-al-2025-mobile-general-position-cylinders:s2",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "klavzar-et-al-2025-mobile-general-position-cylinders",
+      "scope": "in_scope",
+      "statement": "For $r\\in\\{7,10\\}$ and $2\\le s\\le4$, $\\operatorname{Mobgp}(C_r\\square P_s)=4$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Five-robot reachability on seven- and ten-cycle cylinders: An alternative to Shallcross, Tuite and Vesel's proof of the conjecture of Klavžar et al.",
+      "toolchain": null,
+      "version": 2,
+      "work": "klavzar-et-al-2025-mobile-general-position-cylinders"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:klavzar-et-al-2025-mobile-general-position-cylinders:2:s3",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "54600497c5a998de506a626581d30b0cd70681af",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/54600497c5a998de506a626581d30b0cd70681af/D5/S3/Combinatorics/Graph/GeneralPosition/CylinderSevenTen.lean#L904"
+      },
+      "lineage": "collected:klavzar-et-al-2025-mobile-general-position-cylinders:s3",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "klavzar-et-al-2025-mobile-general-position-cylinders",
+      "scope": "in_scope",
+      "statement": "Let $r\\in\\{7,10\\}$ and $s\\ge5$. In any five-robot general-position\nplacement, index the occupied columns $x_0,\\ldots,x_4$ by increasing\nrobot row. The vertices that can be visited from this placement are exactly\n\\[\n \\{(x_i,y):0\\le i\\le4,\\ i\\le y\\le s-5+i\\}.\n\\]\nOne sequence visits all $5(s-4)$ such vertices.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Five-robot reachability on seven- and ten-cycle cylinders: An alternative to Shallcross, Tuite and Vesel's proof of the conjecture of Klavžar et al.",
+      "toolchain": null,
+      "version": 2,
+      "work": "klavzar-et-al-2025-mobile-general-position-cylinders"
+    }
+  ]
+}

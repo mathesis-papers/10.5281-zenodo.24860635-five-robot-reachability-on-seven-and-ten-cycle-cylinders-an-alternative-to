@@ -1,0 +1,239 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Five-robot reachability on seven- and ten-cycle cylinders: an alternative to Shallcross, Tuite and Vesel's proof of the conjecture of Klavzar et al.},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Mobile general position; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{Five-robot reachability on seven- and ten-cycle cylinders\\[.4em]
+\large An alternative to Shallcross, Tuite and Vesel's proof\\
+of the conjecture of Klav\v{z}ar et al.}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore;\\\small ChronoAI Pte Ltd, Singapore}
+\date{3 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We give an alternative to Shallcross, Tuite and Vesel's proof
+\cite[2026, Proposition~2.3]{stv} of the conjecture of Klav\v{z}ar et al.
+\cite[\S3, immediately after Proposition~3.7, journal p.~776]{posing}
+that the seven- and ten-cycle cylinders have mobile general position
+number four at every height $s\ge5$. From any placement of five robots in
+general position, exactly $5(s-4)$ vertices can be visited: the columns
+are fixed and each robot can occupy exactly $s-4$ consecutive rows.
+\end{abstract}
+
+Write $C_r$ for the cycle on $r$ vertices and $P_s$ for the path on $s$
+vertices. In the cylinder $C_r\square P_s$, a step changes one coordinate
+along an edge of its factor. A set is in \emph{general position} if no
+vertex of the set lies on a shortest path between two others. A legal move
+shifts one robot to an adjacent, unoccupied vertex and preserves general
+position. The \emph{mobile general position number} $\operatorname{Mobgp}$
+is the largest number of robots with a starting placement from which a
+sequence of legal moves visits every vertex, counting the initial positions.
+
+Klav\v{z}ar, Patk\'os, Rus and Yero showed that the ordinary general
+position number is five in both cases \cite[Theorem~3.2]{static}.
+Klav\v{z}ar et al. found five-robot traversals for the cylinders of
+circumference $9$ and at least $11$ at heights $s\ge5$
+\cite[Proposition~3.7]{posing}. They obtained the lower bound of four
+for the two exceptional circumferences from the prism values and a path
+extension lemma \cite[Theorem~3.4 and Lemma~3.5]{posing}, and asked for
+the exact values again in the fourth bullet of \S5 (p.~779). Both cases
+are settled in Shallcross, Tuite and Vesel \cite[Proposition~2.3]{stv}
+by compressing to height five and excluding a move in the bottom row.
+Here we classify the five-robot states at any height and rule out
+horizontal moves in \emph{every} row. The classification also determines
+the vertices reachable from each five-robot placement. A direct four-robot
+traversal gives the matching lower bound.
+
+\begin{theorem}\label{thm:main}
+For $r\in\{7,10\}$ and every integer $s\ge5$,
+$\operatorname{Mobgp}(C_r\square P_s)=4$.
+\end{theorem}
+
+\begin{proof}
+Write a vertex as $(x,y)$ with $x\in\mathbb Z/r\mathbb Z$ and
+$0\le y<s$. The cycle distance $d_r(x,z)$ is the smaller of the two arc
+lengths. The distance between $(x,y)$ and $(z,t)$ is $d_r(x,z)+|y-t|$:
+every walk needs at least that many steps, and concatenating shortest
+walks in the two factors attains the bound. By the two triangle
+inequalities, a vertex is between two endpoints precisely when both
+coordinates are between the corresponding endpoints. For the cycle
+coordinate, ``$b$ is between $a$ and $c$'' means
+$d_r(a,b)+d_r(b,c)=d_r(a,c)$, including endpoint equality.
+
+\medskip\noindent\textbf{Upper bound.}
+Sort any general-position set by nondecreasing row, breaking ties
+arbitrarily. Its cycle word is \emph{admissible}: for $i<j<k$ the cycle
+coordinate in position $j$ is not between those in positions $i$ and
+$k$, because the row coordinate already is between. The finite tests in
+Table~\ref{tab:words} give three facts. The only admissible five-words
+starting at $0$ have $x_i=\pm ki\pmod r$ for $0\le i\le4$ and the listed
+step $k$. Neither word extends to an admissible six-word. For each
+adjacent pair in either word, one of its coordinates is between the
+other and a third coordinate of the word. Rotation reduces every first
+coordinate to $0$, so the assertions apply to arbitrary first coordinates.
+
+\begin{table}[htbp]
+\centering
+\begin{tabular}{cclc}
+\toprule
+$r$ & Step $k$ & Admissible five-words starting at $0$ & Admissible extensions \\
+\midrule
+7 & 2 & $(0,2,4,6,1)$ and its reflection & None \\
+10 & 3 & $(0,3,6,9,2)$ and its reflection & None \\
+\bottomrule
+\end{tabular}
+\caption{Tests with first coordinate $0$. For each of the two admissible
+five-words, all four adjacent pairs have the stated obstruction.}
+\label{tab:words}
+\end{table}
+
+To reproduce the tests, enumerate the possible tails in
+$\{0,\ldots,r-1\}^4$ and reject a word if the distance equality holds for
+any increasing triple. Append each column to the
+survivors and apply the same rule. Finally,
+for each adjacent pair $(a,b)$ in each survivor, test whether $a$ is
+between $b$ and one of the other three entries or vice versa.
+
+There cannot be six occupied vertices, since the first six in row order
+would give an admissible six-word. With five vertices, a repeated row
+would give a tied adjacent pair. The third coordinate in the pair
+obstruction then also gives a product geodesic: the middle vertex in
+the cycle equality shares its row with an endpoint. Thus in every
+five-robot state the rows are distinct. Conversely, with distinct rows
+the middle vertex of any geodesic triple would have the middle row,
+so admissibility suffices for general position.
+
+A horizontal move leaves the rows and their order fixed. It would change
+one entry of a word of the form $a\pm ki$, with $a$ the initial coordinate,
+and preserve the other four.
+Two such words agreeing in four positions agree in two consecutive
+positions (among the five indices). Their consecutive differences must
+therefore agree; since $k\not\equiv-k\pmod r$, they have the same sign
+and, by agreement at one position, the same initial coordinate. A
+horizontal move is impossible. Every legal five-robot move preserves
+all occupied cycle coordinates, while there are $r>5$ columns to visit.
+
+\medskip\noindent\textbf{Lower bound.}
+Label four robots $0,1,2,3$. Initially put robots $0,1$ in row $0$ and
+robots $2,3$ in row $1$. In each of the following cycle words, these
+two groups are separated in the row coordinate: every row of the first
+group is strictly below every row of the second. Table~\ref{tab:turn}
+lists a horizontal sequence in a fixed row pair. Each transition
+advances one robot by one column; the last word is the first translated
+by one. For each word in the table, any cycle-between triple of distinct
+labels has its middle label in the opposite group from both endpoints.
+This follows by testing the ordered triples of each word with $d_r$.
+Such a middle label cannot lie between the endpoint rows as long as
+the groups stay separated. The four columns in each word are distinct,
+so the moves never collide.
+
+\begin{table}[htbp]
+\centering
+\begin{tabular}{cl}
+\toprule
+$r$ & Cycle words in order (one entry per robot) \\
+\midrule
+7 & $(0,4,1,5),(0,4,2,5),(1,4,2,5),(1,4,2,6),(1,5,2,6)$ \\
+10 & $(0,5,1,6),(0,5,2,6),(0,5,2,7),(1,5,2,7),(1,6,2,7)$ \\
+\bottomrule
+\end{tabular}
+\caption{One column advance of the four-robot configuration.}
+\label{tab:turn}
+\end{table}
+
+Repeat the horizontal sequence with translated columns $r$ times to
+visit both rows and return to the first word. To shift a pair from
+rows $(y,y+1)$ to $(y+1,y+2)$, when $y+2<s$, hold the columns fixed
+and advance the row of each robot in the order $2,3,0,1$. The groups
+remain strictly separated: both upper-group robots move first. Then
+repeat the horizontal sequence. This visits every row pair from $(0,1)$
+to $(s-2,s-1)$ and hence every vertex.
+\end{proof}
+
+\newpage
+\begin{corollary}\label{cor:short}
+For $r\in\{7,10\}$ and $2\le s\le4$, $\operatorname{Mobgp}(C_r\square P_s)=4$.
+\end{corollary}
+\begin{proof}
+Five robots require five distinct rows by the same cycle-word test, and
+the four-robot construction needs only two rows to start. These are the
+small heights already determined by Klav\v{z}ar et al.
+\cite[\S3, p.~776]{posing}.
+\end{proof}
+
+\begin{corollary}\label{cor:reach}
+Let $r\in\{7,10\}$ and $s\ge5$. In any five-robot general-position
+placement, index the occupied columns $x_0,\ldots,x_4$ by increasing
+robot row. The vertices that can be visited from this placement are exactly
+\[
+ \{(x_i,y):0\le i\le4,\ i\le y\le s-5+i\}.
+\]
+One sequence visits all $5(s-4)$ such vertices.
+\end{corollary}
+\begin{proof}
+The columns cannot change and the rows remain distinct, so no robot can
+pass another. Robot $i$ always has $i$ rows occupied below it and $4-i$
+above it, giving the claimed interval. Conversely, for the fixed cycle
+word, every choice of strictly increasing rows is in general position.
+Lower the robots in order $0,1,2,3,4$ to rows $0,1,2,3,4$: when robot $i$
+moves, the preceding robots are below row $i$ and the following ones
+remain above it. Now raise the robots in reverse order to rows
+$s-5,s-4,\ldots,s-1$, where robot $i$ ends at $s-5+i$. The already raised
+robots remain above its target and the others below its starting row.
+Each robot sweeps its entire interval, and the five columns are distinct.
+\end{proof}
+
+\paragraph{Coverage.}
+The finite checks concern the cycle words and local moves, not a bounded
+range of heights. Theorem~\ref{thm:main} reproves Shallcross, Tuite and
+Vesel's Proposition~2.3 and answers the fourth question in
+\cite[\S5, p.~779]{posing}. In combination with the other cases in
+\cite[\S3]{posing}, this completes the cylinder classification: for
+$s\ge2$, $C_3\square P_s$ has value three; $C_4\square P_2$ has value two
+and $C_4\square P_s$ for $s\ge3$ has value three. For $r\ge5$ the value
+is five when $s\ge5$ and $r\in\{9,11,12,13,\ldots\}$,
+and four otherwise. The torus question immediately following the cylinder question is
+separate: it is treated in \cite[Theorem~3.17]{stv}, not by the cylinder
+argument. The Lean declaration
+\href{https://github.com/the-omega-institute/trureturing/blob/54600497c5a998de506a626581d30b0cd70681af/D5/S3/Combinatorics/Graph/GeneralPosition/CylinderSevenTen.lean\#L904}{\texttt{CylinderSevenTen.result}}
+proves the two equalities in Theorem~\ref{thm:main} for every natural
+$s\ge5$. The smaller-height equality follows from the written argument
+and the same local checks. The exact reachability formula in
+Corollary~\ref{cor:reach} follows from the written row-sweep argument on
+the classified five-robot words.
+
+\begin{thebibliography}{9}
+\bibitem{posing} S.~Klav\v{z}ar, A.~Krishnakumar, D.~Kuziak, E.~Shallcross,
+J.~Tuite, and I.~G.~Yero, \emph{Moving through Cartesian products, coronas
+and joins in general position}, Discrete Appl. Math. \textbf{379} (2026),
+768--780. \url{https://doi.org/10.1016/j.dam.2025.10.041}.
+\url{https://arxiv.org/abs/2505.00535v1} (original posting).
+\bibitem{static} S.~Klav\v{z}ar, B.~Patk\'os, G.~Rus, and I.~G.~Yero,
+\emph{On general position sets in Cartesian products}, Results Math.
+\textbf{76} (2021), article~123.
+\url{https://doi.org/10.1007/s00025-021-01438-x}.
+\bibitem{stv} E.~Shallcross, J.~Tuite, and A.~Vesel,
+\emph{Mobile general position for torus and cylinder graphs},
+\url{https://arxiv.org/abs/2611.41282v1} (2026).
+\end{thebibliography}
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under \href{https://creativecommons.org/licenses/by/4.0/}{Creative Commons Attribution 4.0 International (CC BY 4.0)}.
+\end{document}
